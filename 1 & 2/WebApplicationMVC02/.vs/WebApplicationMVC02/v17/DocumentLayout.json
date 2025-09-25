@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\viewmodel\\departmentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\viewmodel\\departmentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\views\\student\\showdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\views\\student\\showdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\views\\student\\showall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\views\\student\\showall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\stucrsres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\stucrsres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|c:\\users\\engab\\downloads\\webapplicationmvc02\\webapplicationmvc02\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1DED30-C5C2-4856-9E86-B4B1686864C8}|WebApplicationMVC02\\WebApplicationMVC02.csproj|solutionrelative:webapplicationmvc02\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\ViewModel\\DepartmentDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\ViewModel\\DepartmentDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\ViewModel\\DepartmentDetailsViewModel.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\ViewModel\\DepartmentDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T23:25:43.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvzwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T23:17:44.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShowDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Views\\Student\\ShowDetails.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Views\\Student\\ShowDetails.cshtml",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Views\\Student\\ShowDetails.cshtml",
+              "RelativeToolTip": "WebApplicationMVC02\\Views\\Student\\ShowDetails.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T19:39:14.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShowAll.cshtml",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Views\\Student\\ShowAll.cshtml",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Views\\Student\\ShowAll.cshtml",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Views\\Student\\ShowAll.cshtml",
+              "RelativeToolTip": "WebApplicationMVC02\\Views\\Student\\ShowAll.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T19:36:27.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:33:29.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:17:55.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Teacher.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:50.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Student.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:44.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StuCrsRes.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\StuCrsRes.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\StuCrsRes.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\StuCrsRes.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\StuCrsRes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:40.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:35.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Department.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:30.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Models\\Course.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:14:55.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplicationMVC02\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\WebApplicationMVC02\\WebApplicationMVC02\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplicationMVC02\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:14:48.201Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

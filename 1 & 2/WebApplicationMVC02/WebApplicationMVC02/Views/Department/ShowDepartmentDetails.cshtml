@@ -1,0 +1,17 @@
+﻿@using WebApplicationMVC02.ViewModel
+
+@model DepartmentDetailsViewModel
+
+<h2>Department: @Model.DepartmentName</h2>
+
+<p><strong>Department State:</strong> @Model.DepartmentState</p>
+
+<form>
+    <label for="students">Select Student (Age > 25):</label>
+    <select id="students" name="students" class="form-control">
+        @foreach (var student in Model.StudentsAbove25)
+        {
+            <option value="@student.Value">@student.Text</option>
+        }
+    </select>
+</form>

@@ -1,0 +1,31 @@
+﻿@model Student
+
+<h2>Student Details</h2>
+
+<div>
+    <p><strong>Id:</strong> @Model.Id</p>
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Age:</strong> @Model.Age</p>
+    <p><strong>Department:</strong> @Model.Department?.Name</p>
+</div>
+
+<h3>Courses</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Course Name</th>
+            <th>Grade</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var crs in Model.StuCrsRes)
+        {
+            <tr>
+                <td>@crs.Course.Name</td>
+                <td>@crs.Grade</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Student" asp-action="ShowAll">Back to list</a>
